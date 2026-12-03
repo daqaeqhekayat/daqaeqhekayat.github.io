@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://daqaeqhekayat.github.io/sitemap.xml
